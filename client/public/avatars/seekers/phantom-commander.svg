@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Phantom Commander">
+  <defs>
+    <linearGradient id="bg-phantom-commander" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0F1F"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-phantom-commander)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#E7D27A" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#E7D27A" fill-opacity="0.14"/>
+  <line x1="100" y1="56" x2="100" y2="24" stroke="#E7D27A" stroke-width="3"/><circle cx="100" cy="22" r="5" fill="#E7D27A"/><circle cx="100" cy="22" r="10" fill="#E7D27A" opacity="0.25"/>
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#2C1B4A"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#c5a58a"/>
+  
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#F0C9A8"/>
+  <path d="M64 92 Q60 52 100 50 Q140 52 136 92 Q126 72 100 74 Q74 72 64 92 Z" fill="#E0E0E0"/>
+  <circle cx="86" cy="100" r="4.5" fill="#0B1020"/><circle cx="114" cy="100" r="4.5" fill="#0B1020"/><circle cx="87.5" cy="98.5" r="1.2" fill="#FFFFFF"/><circle cx="115.5" cy="98.5" r="1.2" fill="#FFFFFF"/>
+  <path d="M90 124 Q100 130 110 124" stroke="#0B1020" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  
+  
+  
+</svg>

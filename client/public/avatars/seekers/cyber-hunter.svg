@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Cyber Hunter">
+  <defs>
+    <linearGradient id="bg-cyber-hunter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#061A2B"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-cyber-hunter)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#42A5FF" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#42A5FF" fill-opacity="0.14"/>
+  
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#2B63B8"/><circle cx="46" cy="170" r="16" fill="#42A5FF"/><circle cx="154" cy="170" r="16" fill="#42A5FF"/><circle cx="46" cy="170" r="16" fill="none" stroke="#173C73" stroke-width="3"/><circle cx="154" cy="170" r="16" fill="none" stroke="#173C73" stroke-width="3"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#b08b6f"/>
+  
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#D7A987"/>
+  <path d="M60 100 Q58 44 100 42 Q142 44 140 100 L140 110 L60 110 Z" fill="#2B63B8"/><rect x="66" y="84" width="68" height="12" rx="6" fill="#42A5FF"/>
+  <rect x="70" y="92" width="60" height="13" rx="6.5" fill="#42A5FF" opacity="0.95"/><rect x="74" y="95" width="52" height="4" rx="2" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M90 124 Q100 130 110 124" stroke="#0B1020" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  
+  
+  
+</svg>

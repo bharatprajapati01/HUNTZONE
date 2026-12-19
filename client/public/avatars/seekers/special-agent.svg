@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Special Agent">
+  <defs>
+    <linearGradient id="bg-special-agent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101418"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-special-agent)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#F5F7FF" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#F5F7FF" fill-opacity="0.14"/>
+  
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#1B1F26"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#946b4e"/>
+  
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#B5825F"/>
+  <path d="M64 92 Q60 52 100 50 Q140 52 136 92 Q126 72 100 74 Q74 72 64 92 Z" fill="#0D0D0D"/>
+  <rect x="66" y="94" width="68" height="14" rx="5" fill="#05070C"/><line x1="100" y1="96" x2="100" y2="106" stroke="#F5F7FF" stroke-width="2"/>
+  <path d="M90 124 Q100 130 110 124" stroke="#0B1020" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  
+  <circle cx="64" cy="104" r="5" fill="#F5F7FF"/><path d="M64 109 Q62 120 70 122" stroke="#F5F7FF" stroke-width="2" fill="none"/>
+  
+</svg>

@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #080D18;
+  --color-bg-2: #111827;
+  --color-card: #151F32;
+  --color-primary: #3185FF;
+  --color-neon: #42A5FF;
+  --color-safe: #35D07F;
+  --color-danger: #FF4545;
+  --color-warn: #FFAA35;
+  --color-text: #F5F7FF;
+  --color-muted: #8995AA;
+  --font-display: "Rajdhani", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+  button, a { touch-action: manipulation; }
+}
+
+@layer components {
+  .safe-top { padding-top: env(safe-area-inset-top); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .glow-blue { box-shadow: 0 0 24px -4px rgba(49, 133, 255, 0.55); }
+  .glow-green { box-shadow: 0 0 24px -4px rgba(53, 208, 127, 0.5); }
+  .glow-red { box-shadow: 0 0 24px -4px rgba(255, 69, 69, 0.5); }
+  .card {
+    background: var(--color-card);
+    border: 1px solid rgba(66, 165, 255, 0.12);
+    border-radius: 1.25rem;
+  }
+  .tac-bg {
+    background:
+      radial-gradient(circle at 80% -10%, rgba(49, 133, 255, 0.18), transparent 45%),
+      radial-gradient(circle at 0% 100%, rgba(53, 208, 127, 0.08), transparent 40%),
+      linear-gradient(180deg, #080D18 0%, #0B1222 100%);
+  }
+  .grid-overlay {
+    background-image:
+      linear-gradient(rgba(66, 165, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(66, 165, 255, 0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .btn-primary {
+    @apply flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-5 py-4 font-display text-lg font-bold tracking-wider text-white transition active:scale-[0.98] disabled:opacity-50;
+    box-shadow: 0 0 28px -6px rgba(49, 133, 255, 0.7);
+  }
+  .btn-ghost {
+    @apply flex w-full items-center justify-center gap-2 rounded-2xl border border-neon/30 bg-card px-5 py-4 font-display text-lg font-bold tracking-wider text-neon transition active:scale-[0.98];
+  }
+  .input {
+    @apply w-full rounded-2xl border border-white/10 bg-bg-2 px-4 py-3.5 text-base text-text placeholder:text-muted outline-none transition focus:border-neon focus:ring-2 focus:ring-neon/30;
+  }
+  .label {
+    @apply mb-1.5 block font-display text-sm tracking-widest text-muted uppercase;
+  }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+.animate-pulse-ring { animation: pulse-ring 2.2s ease-out infinite; }
+.animate-scan { animation: scan 4s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-ring, .animate-scan { animation: none; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Shadow Ninja">
+  <defs>
+    <linearGradient id="bg-shadow-ninja" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A1A33"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-shadow-ninja)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#3185FF" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#3185FF" fill-opacity="0.14"/>
+  
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#141B2B"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#a27457"/>
+  <ellipse cx="100" cy="94" rx="50" ry="56" fill="#080B12"/>
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#C68E6A"/>
+  <path d="M50 100 Q50 38 100 36 Q150 38 150 100 Q140 70 100 66 Q60 70 50 100 Z" fill="#080B12"/>
+  <rect x="70" y="92" width="60" height="13" rx="6.5" fill="#3185FF" opacity="0.95"/><rect x="74" y="95" width="52" height="4" rx="2" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M90 124 Q100 130 110 124" stroke="#0B1020" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <rect x="64" y="74" width="72" height="9" rx="4" fill="#3185FF"/>
+  
+  
+  
+</svg>

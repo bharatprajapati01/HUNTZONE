@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Tactical Tracker">
+  <defs>
+    <linearGradient id="bg-tactical-tracker" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D2414"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-tactical-tracker)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#C5D86D" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#C5D86D" fill-opacity="0.14"/>
+  
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#4C5A2E"/><rect x="68" y="166" width="64" height="56" rx="10" fill="#2D3819" stroke="#C5D86D" stroke-width="2"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#7e573b"/>
+  
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#9A6A48"/>
+  <path d="M62 92 Q62 56 100 54 Q138 56 138 92 Z" fill="#3B4A22"/><rect x="54" y="86" width="60" height="8" rx="4" fill="#3B4A22"/>
+  <circle cx="86" cy="100" r="4.5" fill="#0B1020"/><circle cx="114" cy="100" r="4.5" fill="#0B1020"/><circle cx="87.5" cy="98.5" r="1.2" fill="#FFFFFF"/><circle cx="115.5" cy="98.5" r="1.2" fill="#FFFFFF"/>
+  <path d="M90 124 Q100 130 110 124" stroke="#0B1020" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  
+  
+  
+</svg>

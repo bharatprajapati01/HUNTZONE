@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Mystery Runner">
+  <defs>
+    <linearGradient id="bg-mystery-runner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1A22"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-mystery-runner)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#FF4545" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#FF4545" fill-opacity="0.14"/>
+  
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#2A2A36"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#a58671"/>
+  <ellipse cx="100" cy="94" rx="50" ry="56" fill="#15151D"/>
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#C9A38A"/>
+  <path d="M50 100 Q50 38 100 36 Q150 38 150 100 Q140 70 100 66 Q60 70 50 100 Z" fill="#15151D"/>
+  <circle cx="86" cy="100" r="4.5" fill="#0B1020"/><circle cx="114" cy="100" r="4.5" fill="#0B1020"/><rect x="76" y="112" width="48" height="26" rx="10" fill="#FF4545"/>
+  
+  
+  
+  <circle cx="64" cy="104" r="5" fill="#FF4545"/><path d="M64 109 Q62 120 70 122" stroke="#FF4545" stroke-width="2" fill="none"/>
+  
+</svg>

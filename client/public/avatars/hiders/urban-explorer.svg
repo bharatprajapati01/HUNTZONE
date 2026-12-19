@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Urban Explorer">
+  <defs>
+    <linearGradient id="bg-urban-explorer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F2A24"/>
+      <stop offset="1" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" rx="28" fill="url(#bg-urban-explorer)"/>
+  <path d="M0 40H200M0 80H200M0 120H200M0 160H200M0 200H200M40 0V240M80 0V240M120 0V240M160 0V240" stroke="#35D07F" stroke-opacity="0.07"/>
+  <circle cx="100" cy="100" r="70" fill="#35D07F" fill-opacity="0.14"/>
+  <rect x="34" y="150" width="30" height="64" rx="9" fill="#222C38" stroke="#35D07F" stroke-width="2"/><line x1="46" y1="154" x2="46" y2="210" stroke="#35D07F" stroke-width="2" opacity="0.7"/>
+  <path d="M28 240 Q30 162 100 152 Q170 162 172 240 Z" fill="#3A4A5C"/>
+  <rect x="89" y="122" width="22" height="34" rx="8" fill="#805840"/>
+  
+  
+  <ellipse cx="100" cy="98" rx="36" ry="42" fill="#9C6B4E"/>
+  <path d="M64 92 Q60 52 100 50 Q140 52 136 92 Q126 72 100 74 Q74 72 64 92 Z" fill="#2A1B12"/>
+  <circle cx="86" cy="100" r="4.5" fill="#0B1020"/><circle cx="114" cy="100" r="4.5" fill="#0B1020"/><circle cx="87.5" cy="98.5" r="1.2" fill="#FFFFFF"/><circle cx="115.5" cy="98.5" r="1.2" fill="#FFFFFF"/>
+  <path d="M90 124 Q100 130 110 124" stroke="#0B1020" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  
+  
+  
+</svg>

@@ -1,0 +1,20 @@
+# Render blueprint for the HUNTZONE API. Secrets are set in the Render dashboard, not here.
+services:
+  - type: web
+    name: huntzone-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CLIENT_ORIGIN
+        sync: false   # e.g. https://huntzone.vercel.app
+      - key: MONGODB_URI
+        sync: false   # MongoDB Atlas connection string
+      - key: JWT_SECRET
+        sync: false   # long random string
