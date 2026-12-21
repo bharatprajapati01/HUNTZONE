@@ -13,6 +13,8 @@ import { recordMatch } from './matchService.js';
 export const STAGE_FRACTIONS = [1, 0.7, 0.44, 0.24, 0.08]; // 500 m -> 350 -> 220 -> 120 -> 40 at the default
 export const WARN_BEFORE_SHRINK_MS = 60_000;
 export const FIX_MAX_AGE_MS = 10_000; // ignore positions older than this for zone damage and nearby checks
+// GPS error allowed before a hider counts as outside. Capped so a noisy fix can't hide a player outside the zone.
+export const ZONE_GPS_MARGIN_CAP_M = 20;
 export const TAG_FIX_MAX_AGE_MS = 5_000;
 export const TAG_MAX_ACCURACY_M = 30;
 export const TAG_COOLDOWN_MS = 10_000;
@@ -207,7 +209,7 @@ export function tick(run, now) {
       continue; // no recent fix: no damage (benefit of the doubt)
     }
     const distance = haversineMeters(run.center, pos);
-    const outside = distance - pos.accuracy > zone.radiusM;
+    const outside = distance - Math.min(pos.accuracy, ZONE_GPS_MARGIN_CAP_M) > zone.radiusM;
     if (!outside) {
       p.outsideSince = null;
       p.lastDamageAt = null;

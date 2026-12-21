@@ -91,7 +91,11 @@ export default function Game() {
       setConsented(false);
       toast(p.reason === 'tagged' ? 'You were tagged. You are now a spectator.' : p.reason === 'zone' ? 'You ran out of health. Spectating.' : 'You left the match.', 'error');
     } else if (p.reason === 'tagged') {
-      toast(`${p.username} was tagged`, 'info');
+      toast(`${p.username} was tagged and eliminated`, 'info');
+    } else if (p.reason === 'zone') {
+      toast(`${p.username} ran out of health outside the zone`, 'info');
+    } else if (p.reason === 'left') {
+      toast(`${p.username} left the match`, 'info');
     }
   }, [code, toast]);
 
@@ -118,7 +122,8 @@ export default function Game() {
   const aliveCount = match.zone?.aliveCount ?? room?.aliveCount ?? room?.playerCount;
   const zoneCenter = zone?.center || room?.playingArea?.center || null;
   const distanceToZone = zone && geo.position ? distanceMeters(geo.position, zoneCenter) - zone.radiusM : null;
-  const outside = distanceToZone != null && distanceToZone > (geo.position?.accuracy || 0);
+  // Same GPS margin as the server (capped at 20 m), so the warning and the damage agree.
+  const outside = distanceToZone != null && distanceToZone > Math.min(geo.position?.accuracy || 0, 20);
 
   useEffect(() => {
     if (outside && !outsideWarned.current && isPlaying) {

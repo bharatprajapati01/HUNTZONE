@@ -45,11 +45,11 @@ Mobile-first PWA: React + Vite client, Express + MongoDB API.
 - Geolocation needs HTTPS or `localhost`, and the browser must stay open. Background tracking isn't reliable on phones.
 
 **Phase 3 — Multiplayer rooms and lobby (built, not yet tested against a live database)**
-- [x] Create a room with a 6-character code, settings and 5–10 player capacity
+- [x] Create a room with a 6-character code, settings and 2–10 player capacity (host chooses)
 - [x] Join by code, with capacity checks, duplicate-membership protection and idempotent re-join
 - [x] Ready system; host is always ready; leave, remove a player, cancel the room
-- [x] Host starts the match once at least 5 players are in and all non-host players are ready
-- [x] Server assigns roles randomly (5–10 players: 1–2 Seekers) and avatars for each role
+- [x] Host starts the match once at least 2 players are in and all non-host players are ready
+- [x] Server assigns roles randomly (2–4 players: 1 Seeker; 5–6: 1; 7–10: 2) and avatars for each role
 - [x] Each player sees only their own role; roster is visible to members only
 - [x] Socket.IO lobby: JWT-authenticated sockets, live `room:updated`, `room:closed`, `room:removed`
 - [x] Lobby, Create Game and Join Game screens; Play hub with "resume open room"
