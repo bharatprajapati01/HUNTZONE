@@ -15,8 +15,9 @@ export const WARN_BEFORE_SHRINK_MS = 60_000;
 export const FIX_MAX_AGE_MS = 10_000; // ignore positions older than this for zone damage and nearby checks
 // GPS error allowed before a hider counts as outside. Capped so a noisy fix can't hide a player outside the zone.
 export const ZONE_GPS_MARGIN_CAP_M = 20;
-export const TAG_FIX_MAX_AGE_MS = 5_000;
-export const TAG_MAX_ACCURACY_M = 30;
+// Tag checks use the same freshness window as the Seeker's nearby list, so a hider shown as "in range" can be tagged.
+export const TAG_FIX_MAX_AGE_MS = 10_000;
+export const TAG_MAX_ACCURACY_M = 40;
 export const TAG_COOLDOWN_MS = 10_000;
 export const TICK_MS = 1000;
 export const NEARBY_EVERY_MS = 2000;

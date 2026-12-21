@@ -16,10 +16,14 @@ export default function useLocationSharing({ code, enabled, position }) {
 
   useEffect(() => {
     if (!enabled) return undefined;
+    let lastSentTimestamp = null;
     const timer = setInterval(() => {
       const socket = getSocket();
       const fix = latest.current;
       if (!socket?.connected || !fix || Date.now() - fix.timestamp > MAX_FIX_AGE_MS) return;
+      // Don't resend a fix the server already has; it would only be rejected as out of order.
+      if (fix.timestamp === lastSentTimestamp) return;
+      lastSentTimestamp = fix.timestamp;
       socket.emit(
         'location:update',
         { code, lat: fix.lat, lng: fix.lng, accuracy: fix.accuracy, timestamp: fix.timestamp },
