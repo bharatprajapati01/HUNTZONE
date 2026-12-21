@@ -18,7 +18,7 @@ const roomSchema = new mongoose.Schema(
     hostId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
     name: { type: String, required: true, trim: true, minlength: 3, maxlength: 40 },
     status: { type: String, enum: ['lobby', 'playing', 'finished', 'cancelled'], default: 'lobby', index: true },
-    maxPlayers: { type: Number, required: true, min: 5, max: 10 },
+    maxPlayers: { type: Number, required: true, min: 2, max: 10 },
     settings: { type: settingsSchema, default: () => ({}) },
     // Filled in by the playing-area step (Phase 4).
     playingArea: {

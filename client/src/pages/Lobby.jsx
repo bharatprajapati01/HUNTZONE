@@ -229,7 +229,7 @@ export default function Lobby() {
               </button>
               {!room.canStart && (
                 <p className="text-center text-xs text-muted">
-                  {!room.playingArea ? 'Set a playing area. ' : ''}Needs 5 players, all ready. Currently {room.playerCount}.
+                  {!room.playingArea ? 'Set a playing area. ' : ''}Needs at least 2 players, all ready. Currently {room.playerCount}.
                 </p>
               )}
               <button className="btn-ghost" onClick={() => { setDraft(null); setShowSettings((v) => !v); }}>

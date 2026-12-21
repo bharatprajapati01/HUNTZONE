@@ -14,7 +14,7 @@ const settings = z.object({
 
 export const createRoomSchema = z.object({
   name: z.string().trim().min(3, 'Room name needs 3+ characters').max(40),
-  maxPlayers: z.number().int().min(5, 'Rooms need 5 to 10 players').max(10, 'Rooms need 5 to 10 players'),
+  maxPlayers: z.number().int().min(2, 'Rooms need 2 to 10 players').max(10, 'Rooms need 2 to 10 players'),
   settings: settings.optional(),
 });
 

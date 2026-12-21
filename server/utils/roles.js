@@ -1,9 +1,9 @@
 import { randomInt } from 'node:crypto';
 
 // Seeker count per player total, from the spec. Everyone else is a Hider.
-const SEEKERS_BY_PLAYERS = { 5: 1, 6: 1, 7: 2, 8: 2, 9: 2, 10: 2 };
+const SEEKERS_BY_PLAYERS = { 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 2, 8: 2, 9: 2, 10: 2 };
 
-export const MIN_PLAYERS = 5;
+export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 10;
 
 export function seekerCountFor(playerCount) {

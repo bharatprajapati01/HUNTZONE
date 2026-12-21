@@ -5,7 +5,7 @@ import { Crosshair, Users, ShieldAlert, MapPin } from 'lucide-react';
 
 const steps = [
   { icon: Crosshair, title: 'CHOOSE YOUR CHARACTER', text: 'Pick a Hider and a Seeker look. Cosmetic only, so skill decides the match.' },
-  { icon: Users, title: 'JOIN A MATCH', text: 'Enter a six-character room code and gather 5 to 10 players in the lobby.' },
+  { icon: Users, title: 'JOIN A MATCH', text: 'Enter a six-character room code and gather 2 to 10 players in the lobby.' },
   { icon: MapPin, title: 'HIDE OR HUNT', text: 'Seekers track down Hiders in the real world. Hiders blend in and stay out of reach.' },
   { icon: ShieldAlert, title: 'SURVIVE THE ZONE', text: 'The safe zone shrinks every stage. Stay inside it or lose health.' },
 ];

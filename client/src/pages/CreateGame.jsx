@@ -65,8 +65,8 @@ export default function CreateGame() {
 
           <div>
             <span className="label">Max players</span>
-            <div className="grid grid-cols-6 gap-2">
-              {[5, 6, 7, 8, 9, 10].map((n) => (
+            <div className="grid grid-cols-5 gap-2 sm:grid-cols-9">
+              {[2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
                 <button type="button" key={n} onClick={() => setMaxPlayers(n)} aria-pressed={maxPlayers === n}
                   className={`rounded-xl py-3 font-display text-lg font-bold transition ${maxPlayers === n ? 'bg-primary text-white glow-blue' : 'bg-bg-2 text-muted'}`}>
                   {n}
